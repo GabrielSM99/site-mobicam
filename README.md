@@ -37,11 +37,11 @@ Para o funcionamento correto do envio de e-mails em servidores Locaweb com PHP 8
    git clone [https://github.com/GabrielSM99/site-mobicam.git](https://github.com/GabrielSM99/site-mobicam.git)
 Instale as dependências:
 
-Bash
+```bash
 npm install
+
 Rode em modo de desenvolvimento:
 
-Bash
 npm run dev
 Deploy
 Ao rodar npm run build, o Vite moverá o script enviar-email.php da pasta /public para a raiz da /dist. O conteúdo da /dist deve ser carregado na pasta public_html do servidor Linux.
