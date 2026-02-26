@@ -1,44 +1,47 @@
-# Nome do Seu Projeto (Ex: Landing Page Tech Solutions)
+# Mobicam - Monitoramento de Frotas 🚚
 
-Este é um projeto desenvolvido em **React** com **Vite**, focado em oferecer uma interface moderna, responsiva e de alta performance. O projeto foi estruturado para ser totalmente independente, utilizando as melhores práticas de desenvolvimento front-end.
+Este é o site informacional da **Mobicam**, uma empresa especializada em soluções de monitoramento e câmeras para frotas. O projeto foi desenvolvido com foco em performance, design responsivo e um sistema de orçamento integrado via PHP.
 
-## 🚀 Tecnologias Utilizadas
+## 🛠️ Tecnologias Utilizadas
 
-* **React 18** - Biblioteca principal para construção da interface.
-* **Vite** - Build tool ultrarrápido para desenvolvimento.
-* **Tailwind CSS** - Framework utilitário para estilização moderna e responsiva.
-* **Radix UI** - Componentes de interface acessíveis e sem estilização forçada.
-* **Lucide React** - Conjunto de ícones vetoriais leves.
-* **Framer Motion** - Biblioteca para animações fluidas.
+* **Frontend:** React.js com Vite.
+* **Estilização:** Tailwind CSS.
+* **Animações:** Framer Motion & Lucide Icons.
+* **Backend:** PHP 8.0 (processamento de formulários via SMTP/Postfix).
+* **Hospedagem:** Locaweb (Ambiente Linux).
 
-## 🛠️ Como rodar o projeto localmente
+## 🚀 Funcionalidades
 
-Siga os passos abaixo para configurar o ambiente:
+- [x] Landing page responsiva e moderna.
+- [x] Seções de serviços (Caminhões, Vans, Ônibus, Escolar).
+- [x] Formulário de contato dinâmico com validação em tempo real.
+- [x] Integração com backend PHP para envio de orçamentos por e-mail.
+- [x] Otimização para SEO e carregamento rápido de imagens.
 
-1. **Clone o repositório:**
+## 📁 Estrutura de Pastas (Destaques)
+
+* `/src`: Componentes React e lógica da aplicação.
+* `/public`: Assets estáticos e o script `enviar-email.php` (essencial para o deploy).
+* `php.ini`: Configurações personalizadas para o ambiente de produção na Locaweb.
+
+## ⚙️ Configuração para Produção (Locaweb)
+
+Para o funcionamento correto do envio de e-mails em servidores Locaweb com PHP 8.0, o projeto utiliza:
+1.  **Parâmetro `-r`**: OBRIGATÓRIO para o Postfix da Locaweb para evitar bloqueio de remetente.
+2.  **php.ini customizado**: Necessário para habilitar a função `mail()` se estiver desativada por padrão.
+
+### Como rodar localmente
+
+1. Clone o repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-Acesse a pasta do projeto:
-
-Bash
-cd nome-do-repositorio
+   git clone [https://github.com/GabrielSM99/site-mobicam.git](https://github.com/GabrielSM99/site-mobicam.git)
 Instale as dependências:
 
 Bash
 npm install
-Configure as variáveis de ambiente:
-Crie um arquivo .env na raiz do projeto e adicione as variáveis necessárias (veja o arquivo .env.example se disponível).
-
-Inicie o servidor de desenvolvimento:
+Rode em modo de desenvolvimento:
 
 Bash
 npm run dev
-Acesse no navegador:
-O projeto estará disponível em http://localhost:5173.
-
-📦 Build para Produção
-Para gerar a versão otimizada para publicação:
-
-Bash
-npm run build
-Os arquivos finais serão gerados na pasta /dist.
+Deploy
+Ao rodar npm run build, o Vite moverá o script enviar-email.php da pasta /public para a raiz da /dist. O conteúdo da /dist deve ser carregado na pasta public_html do servidor Linux.
