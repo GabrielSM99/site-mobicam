@@ -43,5 +43,9 @@ npm install
 Rode em modo de desenvolvimento:
 
 npm run dev
+
 Deploy
-Ao rodar npm run build, o Vite moverá o script enviar-email.php da pasta /public para a raiz da /dist. O conteúdo da /dist deve ser carregado na pasta public_html do servidor Linux.
+
+Ao rodar npm run build, o Vite moverá o script enviar-email.php da pasta /public para a raiz da /dist.
+
+ O conteúdo da /dist deve ser carregado na pasta public_html do servidor Linux.
