@@ -1,58 +1,44 @@
-**Welcome to your Base44 project**
+# Nome do Seu Projeto (Ex: Landing Page Tech Solutions)
 
+Este é um projeto desenvolvido em **React** com **Vite**, focado em oferecer uma interface moderna, responsiva e de alta performance. O projeto foi estruturado para ser totalmente independente, utilizando as melhores práticas de desenvolvimento front-end.
 
-**About**
+## 🚀 Tecnologias Utilizadas
 
+* **React 18** - Biblioteca principal para construção da interface.
+* **Vite** - Build tool ultrarrápido para desenvolvimento.
+* **Tailwind CSS** - Framework utilitário para estilização moderna e responsiva.
+* **Radix UI** - Componentes de interface acessíveis e sem estilização forçada.
+* **Lucide React** - Conjunto de ícones vetoriais leves.
+* **Framer Motion** - Biblioteca para animações fluidas.
 
-View and Edit  your app on [Base44.com](http://Base44.com)
+## 🛠️ Como rodar o projeto localmente
 
+Siga os passos abaixo para configurar o ambiente:
 
-This project contains everything you need to run your app locally.
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+Acesse a pasta do projeto:
 
+Bash
+cd nome-do-repositorio
+Instale as dependências:
 
-**Edit the code in your local development environment**
+Bash
+npm install
+Configure as variáveis de ambiente:
+Crie um arquivo .env na raiz do projeto e adicione as variáveis necessárias (veja o arquivo .env.example se disponível).
 
+Inicie o servidor de desenvolvimento:
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+Bash
+npm run dev
+Acesse no navegador:
+O projeto estará disponível em http://localhost:5173.
 
+📦 Build para Produção
+Para gerar a versão otimizada para publicação:
 
-**Prerequisites:**
-
-
-1. Clone the repository using the project's Git URL
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
-
-
-```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
-
-
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
-```
-
-
-Run the app: `npm run dev`
-
-
-**Publish your changes**
-
-
-Open [Base44.com](http://Base44.com) and click on Publish.
-
-
-**Docs & Support**
-
-
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
-
-
-Support: [https://app.base44.com/support](https://app.base44.com/support)
-
-
-
-
+Bash
+npm run build
+Os arquivos finais serão gerados na pasta /dist.
