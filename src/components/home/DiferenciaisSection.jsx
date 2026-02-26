@@ -19,7 +19,7 @@ const diferenciais = [
  {
    icon: Wallet,
    title: 'Custo Zero de Software',
-   description: 'Utilizamos o ecossistema gratuito e atualizado da Intelbras. Você é dono dos seus dados, sem taxas mensais de plataforma.',
+   description: 'Utilizamos o ecossistema gratuito e atualizado por parceiros. Você é dono dos seus dados, sem taxas mensais de plataforma.',
    highlight: 'Sem Mensalidades'
  }
 ];
@@ -108,4 +108,4 @@ export default function DiferenciaisSection() {
      </div>
    </section>
  );
-
+}

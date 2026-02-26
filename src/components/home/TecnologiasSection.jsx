@@ -130,7 +130,7 @@ export default function TecnologiasSection() {
            Equipamentos de Alta Performance
          </h3>
          <p className="text-neutral-400 mb-10 max-w-2xl mx-auto">
-           Parceria com a Intelbras para garantir a robustez que o trecho exige.
+           Parceria com a Intelbras e outras grandes empresas para garantir a robustez que o trecho exige.
          </p>
 
 

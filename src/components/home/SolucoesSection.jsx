@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Truck, Bus, GraduationCap, Car, ChevronRight, Check } from 'lucide-react';
-
+image: '/escolar.jpeg'
 
 const solucoes = [
  {
@@ -41,7 +41,7 @@ const solucoes = [
      'Acesso remoto para pais',
      'Conformidade com legislação'
    ],
-   image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&auto=format&q=80'
+   image: '/escolar.jpeg' 
  },
  {
    id: 'apps',
@@ -210,4 +210,3 @@ export default function SolucoesSection() {
    </section>
  );
 }
-

@@ -26,7 +26,7 @@ export default function Footer() {
          </div>
          <p className="text-neutral-300 leading-relaxed max-w-4xl">
            Nossa missão é blindar a frota dos nossos parceiros no RS, utilizando o que há de mais
-           moderno em hardware Intelbras, garantindo que o cliente tenha o controle total do sistema
+           moderno em hardware, garantindo que o cliente tenha o controle total do sistema
            em suas mãos — <span className="font-medium" style={{ color: '#E6B62E' }}>sem letras miúdas, sem mensalidades
            e com suporte ao lado da sua garagem.</span>
          </p>
@@ -63,7 +63,7 @@ export default function Footer() {
              Contato
            </a>
            <span className="text-neutral-600">|</span>
-           <span className="text-neutral-500">Parceiro Intelbras</span>
+           <span className="text-neutral-500">Parceiro Intelbras / ClearCFTV</span>
          </nav>
 
 
